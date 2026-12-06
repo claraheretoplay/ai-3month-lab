@@ -18,6 +18,24 @@
             "cwd":"${workspaceFolder}",
             "console":"integratedTerminal",
             "justMyCode":true
+        },
+        {
+            "name":"调试第6周第3天",
+            "type":"debugpy",
+            "request":"launch",
+            "module":"week06_python_signal.rnn_demo",
+            "cwd":"${workspaceFolder}",
+            "console":"integratedTerminal",
+            "justMyCode":true
+        }
+        {
+            "name":"调试第6周第4天",
+            "type":"debugpy",
+            "request":"launch",
+            "module":"week06_python_signal.attention",
+            "cwd":"${workspaceFolder}",
+            "console":"integratedTerminal",
+            "justMyCode":true
         }
     ]
 }
