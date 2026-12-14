@@ -37,5 +37,14 @@
             "console":"integratedTerminal",
             "justMyCode":true
         }
+        {
+            "name":"调试第6周第5天",
+            "type":"debugpy",
+            "request":"launch",
+            "module":"week06_python_signal.model_cnn_attention",
+            "cwd":"${workspaceFolder}",
+            "console":"integratedTerminal",
+            "justMyCode":true
+        }
     ]
 }
